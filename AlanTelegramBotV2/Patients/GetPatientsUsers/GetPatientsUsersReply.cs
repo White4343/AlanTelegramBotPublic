@@ -1,0 +1,3 @@
+﻿namespace AlanTelegramBotV2.Patients.GetPatientsUsers;
+
+public record GetPatientsUsersReply(IEnumerable<GetPatientsUsersDto> PatientsUsers);

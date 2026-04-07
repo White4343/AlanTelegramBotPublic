@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AlanTelegramBotV2", "AlanTelegramBotV2\AlanTelegramBotV2.csproj", "{5728B6C7-A55C-4AC3-9D09-15FF0D73AD31}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AlanTelegramBotV2.Infrastructure", "AlanTelegramBotV2.Infrastructure\AlanTelegramBotV2.Infrastructure.csproj", "{9FFB4CC0-FC56-4851-B4E2-951BE504ADAF}"
+EndProject
+Project("{E53339B2-1760-4266-BCC7-CA923CBCF16C}") = "docker-compose", "docker-compose.dcproj", "{2BBCCC70-81EC-40E3-86CD-F5EF72A67CBD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AlanTelegramBotV2.TelegramBot", "AlanTelegramBotV2.TelegramBot\AlanTelegramBotV2.TelegramBot.csproj", "{D838A19A-60BA-406F-9710-A56FB49BF817}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5728B6C7-A55C-4AC3-9D09-15FF0D73AD31}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5728B6C7-A55C-4AC3-9D09-15FF0D73AD31}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5728B6C7-A55C-4AC3-9D09-15FF0D73AD31}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5728B6C7-A55C-4AC3-9D09-15FF0D73AD31}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9FFB4CC0-FC56-4851-B4E2-951BE504ADAF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9FFB4CC0-FC56-4851-B4E2-951BE504ADAF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9FFB4CC0-FC56-4851-B4E2-951BE504ADAF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9FFB4CC0-FC56-4851-B4E2-951BE504ADAF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2BBCCC70-81EC-40E3-86CD-F5EF72A67CBD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2BBCCC70-81EC-40E3-86CD-F5EF72A67CBD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2BBCCC70-81EC-40E3-86CD-F5EF72A67CBD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2BBCCC70-81EC-40E3-86CD-F5EF72A67CBD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D838A19A-60BA-406F-9710-A56FB49BF817}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D838A19A-60BA-406F-9710-A56FB49BF817}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D838A19A-60BA-406F-9710-A56FB49BF817}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D838A19A-60BA-406F-9710-A56FB49BF817}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {934CD237-C533-47FE-8AC3-A29054B09D5C}
+	EndGlobalSection
+EndGlobal

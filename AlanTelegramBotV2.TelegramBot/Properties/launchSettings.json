@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "AlanTelegramBotV2.TelegramBot": {
+      "commandName": "Project"
+    },
+    "Docker": {
+      "commandName": "Docker"
+    }
+  }
+}

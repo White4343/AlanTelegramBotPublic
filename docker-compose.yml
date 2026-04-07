@@ -1,0 +1,47 @@
+version: '3.4'
+
+services:
+  alantelegrambotv2:
+    image: ${DOCKER_REGISTRY-}alantelegrambotv2
+    build:
+      context: .
+      dockerfile: AlanTelegramBotV2/Dockerfile
+    ports:
+      - "8080:8080"
+      - "8081:8081"
+
+  alantelegrambotv2.telegrambot:
+    image: ${DOCKER_REGISTRY-}alantelegrambotv2.telegrambot
+    build:
+      context: .
+      dockerfile: AlanTelegramBotV2.TelegramBot/Dockerfile
+    ports:
+      - "9090:9090"
+
+  alantelegrambotv2.database:
+    image: postgres
+    container_name: alantelegrambotv2.database
+    environment:
+      - POSTGRES_DB=users
+      - POSTGRES_USER=postgresuser
+      - POSTGRES_PASSWORD=postgres
+    volumes:
+      - ./containers/usertaskjwt-db:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+
+  pgadmin:
+    image: dpage/pgadmin4
+    container_name: pgadmin4_container
+    restart: always
+    environment:
+      PGADMIN_DEFAULT_EMAIL: alan@alan.com
+      PGADMIN_DEFAULT_PASSWORD: alanpassword
+    volumes:
+      - pgadmin-data:/var/lib/pgadmin
+    ports:
+      - "8888:80"
+
+volumes:
+  local_pgdata:
+  pgadmin-data:
